@@ -2,7 +2,7 @@
 
 **Université Paris 8 · Cours d’IA agentique**
 
-Choisissez un des six sujets ci-dessous. Votre objectif est de construire un agent capable de mener une enquête sur le corpus choisi, de répondre à une question de suivi et de permettre à son utilisateur de vérifier sa conclusion. **Le seul livrable évalué est une démonstration du prototype en fonctionnement.**
+Choisissez un des onze sujets ci-dessous. Votre objectif est de construire un agent capable de mener une enquête sur le corpus choisi, de répondre à une question de suivi et de permettre à son utilisateur de vérifier sa conclusion.
 
 ## Sujets et données
 
@@ -14,6 +14,7 @@ Choisissez un des six sujets ci-dessous. Votre objectif est de construire un age
 | 4. Vérifier une affirmation médiatique | Décomposer une affirmation en questions, retrouver les éléments de preuve et présenter une conclusion sourcée. Signaler les contradictions et les cas où les preuves disponibles ne permettent pas de trancher. | [AVeriTeC · affirmations et collections de preuves, anglais](https://fever.ai/dataset/averitec.html) |
 | 5. Que cache un titre accrocheur ? | Retrouver dans l’article l’information promise par une accroche. Citer le ou les passages qui donnent la réponse et proposer un titre informatif fidèle à l’article. | [Webis Clickbait Spoiling Corpus · archive annotée, anglais](https://zenodo.org/records/8136637) |
 | 6. Qu’est-ce qui rend une information crédible aux yeux du public ? | Interroger l’enquête pour comparer les jugements selon la source affichée, le nombre de réactions ou la mention d’une vérification. Pour chaque comparaison, préciser la variable, l’effectif, l’écart observé et les limites de l’interprétation. | [Arcom · bases anonymisées et dictionnaires des variables, français](https://www.data.gouv.fr/datasets/les-francais-et-les-fausses-informations) |
+| 11. Analyser les discours politiques sur les réseaux sociaux | Interroger un corpus de transcriptions de vidéos pour repérer les thèmes abordés, les arguments employés, les acteurs mentionnés ou l’évolution d’un discours. Comparer plusieurs créateurs, vidéos ou périodes et étayer les réponses par des extraits horodatés, en distinguant les propos observés de leur interprétation. | Corpus au choix, constitué à partir de transcriptions de vidéos publiées sur YouTube, TikTok, Instagram ou d’autres plateformes. Une base existante peut être utilisée, mais aucune source particulière n’est imposée. |
 
 ## Exigences communes
 
@@ -24,9 +25,11 @@ Choisissez un des six sujets ci-dessous. Votre objectif est de construire un age
 - **Relecture humaine.** Avant de finaliser la réponse, affichez les extraits, références ou calculs qui permettent à l’utilisateur de la valider ou de demander une correction.
 - **Évaluation.** Sur quelques questions réservées au test, comparez l’agent à un LLM interrogé en un seul appel, avec les mêmes données disponibles. Examinez l’exactitude, les justificatifs et le nombre d’appels au modèle. Incluez une question à laquelle le corpus ne permet pas de répondre.
 
-## Livrable final — Démonstration du prototype
+## Livrable final — Démonstration et dossier du projet
 
-Prévoyez **10 minutes**. Vous pouvez utiliser un notebook, un terminal ou une interface graphique.
+Le dossier est à déposer sur Moodle au plus tard le **14 janvier 2027**. Il comprend un **fichier PDF unique** dont la première page présente, sur une page, le résumé du projet et le lien vers le dépôt Git public contenant l’ensemble du code. Les pages suivantes regroupent les documents relatifs au projet.
+
+La démonstration du prototype dure **10 minutes**. Vous pouvez utiliser un notebook, un terminal ou une interface graphique.
 
 1. **Présentez le sujet et le corpus (1 min).** Formulez la question à laquelle votre utilisateur cherche à répondre.
 2. **Menez une enquête en direct (5 min).** Lancez une première question, montrez comment l’agent choisit ses outils et posez une question de suivi. Ouvrez une source ou détaillez un calcul, puis montrez l’étape de validation humaine.
